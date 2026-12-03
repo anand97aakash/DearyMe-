@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+       Young     0.9160    0.8015    0.8549       136
+       Adult     0.9520    0.9817    0.9666       545
+
+    accuracy                         0.9457       681
+   macro avg     0.9340    0.8916    0.9107       681
+weighted avg     0.9448    0.9457    0.9443       681

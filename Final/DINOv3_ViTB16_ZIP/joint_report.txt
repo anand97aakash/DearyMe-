@@ -1,0 +1,9 @@
+                  precision    recall  f1-score   support
+
+young_antlerless     0.9106    0.8235    0.8649       136
+  adult_antlered     0.8529    0.7178    0.7796       202
+adult_antlerless     0.8015    0.9067    0.8509       343
+
+        accuracy                         0.8341       681
+       macro avg     0.8550    0.8160    0.8318       681
+    weighted avg     0.8386    0.8341    0.8325       681

@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+  Antlerless     0.9234    0.9061    0.9146       479
+    Antlered     0.7867    0.8218    0.8039       202
+
+    accuracy                         0.8811       681
+   macro avg     0.8551    0.8639    0.8593       681
+weighted avg     0.8829    0.8811    0.8818       681

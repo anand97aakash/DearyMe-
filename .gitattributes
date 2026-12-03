@@ -1,0 +1,4 @@
+Final/**/*.pt filter=lfs diff=lfs merge=lfs -text
+Final/**/*.pth filter=lfs diff=lfs merge=lfs -text
+Final/**/*.bin filter=lfs diff=lfs merge=lfs -text
+Final/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
