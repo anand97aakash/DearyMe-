@@ -38,12 +38,12 @@ macro-F1 on our held-out evaluation.
 - `Final/Scripts/`: final training and evaluation notebooks.
 - `Final/*_ZIP/`: model checkpoints, data splits, predictions,
   classification reports, and confusion matrices.
+- `Final/ConvNeXtV2_Base/`: preliminary ConvNeXt V2 experiments.
 - `Qwen_model/`: head-visibility screening notebook and filtered labels.
-- `Nov_3/`: earlier experiments.
+- `Experiments/`: earlier experiments and Qwen ablation studies.
 
-Start with
-[the ConvNeXt V2 notebook](Final/Scripts/ConvNextV2_base_with_qwen.ipynb).
-Its corresponding results are in
+Start with [the ConvNeXt V2 notebook](Final/Scripts/ConvNextV2_base_with_qwen.ipynb).
+The final selected model and its evaluation results are available in
 [Final/ConvNeXtV2_Base_ZIP/](Final/ConvNeXtV2_Base_ZIP/).
 
 ## Running
